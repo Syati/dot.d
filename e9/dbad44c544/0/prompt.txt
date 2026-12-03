@@ -1,0 +1,1 @@
+files ペインで page up と page down って emacs like にかえれない？
