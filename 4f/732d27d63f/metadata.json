@@ -3,7 +3,7 @@
   "checkpoint_id": "4f732d27d63f",
   "strategy": "manual-commit",
   "branch": "fix-corfu-stuck-popup",
-  "checkpoints_count": 34,
+  "checkpoints_count": 36,
   "files_touched": [
     "herdr/config.toml"
   ],
@@ -28,17 +28,24 @@
       "compact_transcript": "/4f/732d27d63f/2/transcript.jsonl",
       "content_hash": "/4f/732d27d63f/2/content_hash.txt",
       "prompt": "/4f/732d27d63f/2/prompt.txt"
+    },
+    {
+      "metadata": "/4f/732d27d63f/3/metadata.json",
+      "transcript": "/4f/732d27d63f/3/full.jsonl",
+      "compact_transcript": "/4f/732d27d63f/3/transcript.jsonl",
+      "content_hash": "/4f/732d27d63f/3/content_hash.txt",
+      "prompt": "/4f/732d27d63f/3/prompt.txt"
     }
   ],
   "token_usage": {
-    "input_tokens": 325483,
-    "cache_creation_tokens": 26119,
-    "cache_read_tokens": 4972147,
-    "output_tokens": 14039,
-    "api_call_count": 71
+    "input_tokens": 325493,
+    "cache_creation_tokens": 27156,
+    "cache_read_tokens": 5179552,
+    "output_tokens": 14679,
+    "api_call_count": 75
   },
   "redaction": {
-    "replacements": 6,
+    "replacements": 14,
     "layers": {
       "betterleaks": 0,
       "connection_string": 0,
@@ -46,7 +53,7 @@
       "credential_value": 0,
       "credentialed_uri": 0,
       "entropy": 6,
-      "key_context": 1,
+      "key_context": 9,
       "provider_token": 0,
       "shell_stdin": 0
     }
