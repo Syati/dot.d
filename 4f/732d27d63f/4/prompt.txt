@@ -1,0 +1,110 @@
+キーを割り当てられる？
+
+---
+
+meta up、 down はよさそうね　わりあてて
+
+---
+
+home と end ってなににつかえる？
+
+---
+
+meta + left right も付与しておいて
+
+---
+
+通常のleft right ってなに？
+
+---
+
+左押下で以下の画面になるけど
+[Image #1]
+
+---
+
+セッション一覧ね。これ ctrl+t とかにするといいじゃない？
+
+---
+
+claude では、herdr の copymode と同時に、トランスクリプト にはいれないかな？
+
+---
+
+いやいいや。該当のところにいって copymode にせんいするのがいいね
+
+---
+
+claude の trans mode でサーチってどうする？
+
+---
+
+obsidianの  ai に トランスクリプトのはいりかた、サーチなど かいておいて。
+
+---
+
+←でセッション一覧も
+
+---
+
+codex も同様なのある？
+
+---
+
+codex も claude と同様に transcript も同じ用に fn + up, down right left とかにできる？
+
+---
+
+追加して
+
+---
+
+option+up が効いてない気がする。
+
+---
+
+codex
+
+---
+
+トランススクリプトをひらくって ctrl+shift+t って面倒くさいよね。 transcript 出ない場合は、option+up でできない？
+
+---
+
+ctrl-shit-t は削除して
+
+---
+
+設定してもらったの使えないわ。 Ctrl+X 押下の [ で 選択モードはいれんだけどこれを　option+up にすべきか？
+
+---
+
+そうしましょう
+
+---
+
+選択モード入った後 emacs keybind で移動できない？
+
+---
+
+[Image #2] きかないね
+
+---
+
+vim normal じゃなくて emacs mode みたいのないの？
+
+---
+
+２
+
+---
+
+効かないね
+
+---
+
+edit_queued_message はきかないから削除して pager の設定も不要だね
+
+---
+
+commit して
