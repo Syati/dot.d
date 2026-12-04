@@ -80,7 +80,5 @@ keybind = ctrl+alt+cmd+shift+s=end_search
 keybind = alt+p=jump_to_prompt:-1
 keybind = alt+n=jump_to_prompt:1
 
-# codex などで paste するため
-keybind = cmd+v=paste_from_clipboard
 # テキストがなければキーをアプリに渡す (Claude は画像を貼る)
 keybind = performable:cmd+y=paste_from_clipboard
