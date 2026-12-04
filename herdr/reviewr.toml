@@ -3,6 +3,8 @@ github_cli = "op plugin run -- gh"
 [keybindings]
 up = ["ctrl+p", "k", "up"]
 down = ["ctrl+n", "j", "down"]
+page-down = ["ctrl+v", "pagedown"]
+page-up = ["alt+v", "pageup"]
 delete = ["ctrl+h", "d"]
 input-backspace = ["ctrl+h"]
 find = ["ctrl+s", "ctrl+r"]
