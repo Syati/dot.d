@@ -13,7 +13,7 @@ sbx settings set clipboard.textCopy true
 
 # サンドボックスの /var/lib/docker ボリュームのサイズ。
 # 変更後に作ったサンドボックスにだけ効く（既存のものは拡張されない）。
-sbx settings set sandbox.disk.dockerVolume 20g
+sbx settings set sandbox.disk.dockerVolume 40g
 
 # ネットワークポリシー: 既定の Balanced に足す分。ワイルドカードは使わずホストを個別に許可する。
 # 許可済みなら何もしない（何度実行しても重複しない）。
