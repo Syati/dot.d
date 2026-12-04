@@ -1,0 +1,42 @@
+{
+  "cli_version": "0.13.2",
+  "checkpoint_id": "2df247503adc",
+  "strategy": "manual-commit",
+  "branch": "sbx-browser",
+  "checkpoints_count": 32,
+  "files_touched": [
+    "sbx/kits/dev-tools/dev-tools.yaml",
+    "sbx/kits/dev-tools/files/mise-config.toml",
+    "zsh.d/functions/sbx.zsh"
+  ],
+  "sessions": [
+    {
+      "metadata": "/2d/f247503adc/0/metadata.json",
+      "transcript": "/2d/f247503adc/0/full.jsonl",
+      "compact_transcript": "/2d/f247503adc/0/transcript.jsonl",
+      "content_hash": "/2d/f247503adc/0/content_hash.txt",
+      "prompt": "/2d/f247503adc/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 1572760,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 65967232,
+    "output_tokens": 150058,
+    "api_call_count": 477
+  },
+  "redaction": {
+    "replacements": 217,
+    "layers": {
+      "betterleaks": 0,
+      "connection_string": 0,
+      "credential_key": 0,
+      "credential_value": 4,
+      "credentialed_uri": 0,
+      "entropy": 222,
+      "key_context": 4,
+      "provider_token": 0,
+      "shell_stdin": 0
+    }
+  }
+}
