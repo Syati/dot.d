@@ -108,6 +108,13 @@ zle -N yazi-zle
 zle -N fzf-find-file
 zle -N fzf-live-grep
 
+# 画面の内容をスクロール履歴に残してからクリアする (herdr の copy モードで遡るため)
+clear-screen-keep-scrollback() {
+  printf '\n%.0s' {1..$LINES}
+  zle clear-screen
+}
+zle -N clear-screen-keep-scrollback
+bindkey "^l" clear-screen-keep-scrollback
 
 # JetBrainsのターミナル以外でbindkeyを設定
 if [[ "$TERMINAL_EMULATOR" != "JetBrains-JediTerm" ]]; then
