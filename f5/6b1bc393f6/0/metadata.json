@@ -1,0 +1,48 @@
+{
+  "cli_version": "0.13.2",
+  "checkpoint_id": "f56b1bc393f6",
+  "session_id": "dbd492bf-4487-4010-88f4-3ffd65e629c2",
+  "strategy": "manual-commit",
+  "created_at": "2026-12-04T05:42:11.721846Z",
+  "branch": "ghostty-paste-keybind",
+  "checkpoints_count": 5,
+  "save_step_count": 6,
+  "files_touched": [
+    "herdr/config.toml"
+  ],
+  "agent": "Claude Code",
+  "model": "claude-sonnet-5-5",
+  "turn_id": "2f6b8826fa0b",
+  "compact_transcript_start": 0,
+  "token_usage": {
+    "input_tokens": 34,
+    "cache_creation_tokens": 9664,
+    "cache_read_tokens": 988154,
+    "output_tokens": 5601,
+    "api_call_count": 13
+  },
+  "session_token_usage": {
+    "input_tokens": 140,
+    "cache_creation_tokens": 49518,
+    "cache_read_tokens": 2790217,
+    "output_tokens": 21409,
+    "api_call_count": 46
+  },
+  "redaction": {
+    "replacements": 8,
+    "layers": {
+      "betterleaks": 0,
+      "connection_string": 0,
+      "credential_key": 0,
+      "credential_value": 0,
+      "credentialed_uri": 0,
+      "entropy": 8,
+      "key_context": 0,
+      "provider_token": 0,
+      "shell_stdin": 0
+    }
+  },
+  "session_metrics": {
+    "turn_count": 25
+  }
+}
