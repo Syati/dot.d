@@ -2,6 +2,7 @@ onboarding = false
 
 [keys]
 prefix = "cmd+x"
+copy_mode = ["cmd+i", "prefix+["]
 goto = ""
 rename_tab = ["prefix+r", "prefix+shift+t"]
 rename_workspace = ["prefix+shift+r", "prefix+shift+w"]
@@ -55,3 +56,27 @@ key = "cmd+y"
 type = "shell"
 command = '"$HERDR_BIN_PATH" pane send-keys "$HERDR_ACTIVE_PANE_ID" ctrl+v'
 description = "Paste image"
+
+[copy_mode.keys]
+move_left = ["ctrl+b", "left"]
+move_right = ["ctrl+f", "right"]
+move_up = ["ctrl+p", "up"]
+move_down = ["ctrl+n", "down"]
+line_start = "ctrl+a"
+line_end = "ctrl+e"
+select = "ctrl+space"
+copy = ["alt+w", "ctrl+w"]
+exit = ["ctrl+g", "esc"]
+next_word_end = ["alt+f", "e"]
+previous_word = ["alt+b", "b"]
+page_down = ["ctrl+v", "pagedown"]
+page_up = ["alt+v", "pageup"]
+history_start = ["alt+<", "g"]
+history_end = ["alt+>", "G"]
+search_forward = "/"
+search_next = "ctrl+s"
+search_backward = "?"
+search_previous = "ctrl+r"
+
+[update]
+version_check = false
