@@ -3,7 +3,7 @@
   "checkpoint_id": "2df247503adc",
   "strategy": "manual-commit",
   "branch": "sbx-browser",
-  "checkpoints_count": 35,
+  "checkpoints_count": 37,
   "files_touched": [
     "sbx/kits/dev-tools/dev-tools.yaml",
     "sbx/kits/dev-tools/files/mise-config.toml",
@@ -23,17 +23,24 @@
       "compact_transcript": "/2d/f247503adc/1/transcript.jsonl",
       "content_hash": "/2d/f247503adc/1/content_hash.txt",
       "prompt": "/2d/f247503adc/1/prompt.txt"
+    },
+    {
+      "metadata": "/2d/f247503adc/2/metadata.json",
+      "transcript": "/2d/f247503adc/2/full.jsonl",
+      "compact_transcript": "/2d/f247503adc/2/transcript.jsonl",
+      "content_hash": "/2d/f247503adc/2/content_hash.txt",
+      "prompt": "/2d/f247503adc/2/prompt.txt"
     }
   ],
   "token_usage": {
-    "input_tokens": 1572778,
-    "cache_creation_tokens": 6245,
-    "cache_read_tokens": 66504455,
-    "output_tokens": 151933,
-    "api_call_count": 483
+    "input_tokens": 1572792,
+    "cache_creation_tokens": 43492,
+    "cache_read_tokens": 66675715,
+    "output_tokens": 153940,
+    "api_call_count": 489
   },
   "redaction": {
-    "replacements": 227,
+    "replacements": 229,
     "layers": {
       "betterleaks": 0,
       "connection_string": 0,
@@ -41,7 +48,7 @@
       "credential_value": 4,
       "credentialed_uri": 0,
       "entropy": 232,
-      "key_context": 4,
+      "key_context": 6,
       "provider_token": 0,
       "shell_stdin": 0
     }
