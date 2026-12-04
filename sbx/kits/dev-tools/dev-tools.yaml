@@ -1,11 +1,11 @@
 # syntax=docker/sandbox-kit:3
 schemaVersion: "3"
 displayName: Dev Tools
-description: mise (checksum-pinned) plus rg, gh, rtk, entire and git-wt installed via mise, with rtk/language setup for Claude Code and Codex
+description: mise (checksum-pinned) plus rg, gh, agent-browser, rtk, entire and git-wt installed via mise, with host Chrome CDP support and rtk/language setup for Claude Code and Codex
 
 kind: mixin
 provides: ["dev-tools"]
-version: "4.1.0"
+version: "4.2.0"
 
 # mise の挙動をコンテナの環境変数として渡す。
 # ホストの ~/.config/mise/config.toml は sandbox に無いため、ここで補う。
@@ -41,7 +41,7 @@ capabilities:
     config:
       install:
         # イメージに同梱した設定ファイル (files/ → /usr/share/dev-tools/) を使う。
-        # rg / gh / rtk / entire / git-wt は mise (github バックエンド) で入れる。バージョンは files/mise-config.toml。
+        # ツールは mise で入れる。バージョンは files/mise-config.toml。
         # mise の shims は bash (BASH_ENV) 以外では PATH に載らないので、PATH にある
         # ~/.local/bin へ symlink して、hook や sh からも解決できるようにする。
         - command: |
@@ -51,11 +51,12 @@ capabilities:
             cp /usr/share/dev-tools/mise-config.toml "$HOME/.config/mise/config.toml"
             mise install
             mise reshim
-            for b in rg gh rtk entire git-remote-entire git-wt; do
+            for b in rg gh node agent-browser rtk entire git-remote-entire git-wt; do
               ln -sf "$HOME/.local/share/mise/shims/$b" "$HOME/.local/bin/$b"
             done
+            install -m 0755 /usr/share/dev-tools/agent-browser-host "$HOME/.local/bin/agent-browser-host"
           user: agent
-          description: Install rg, gh, rtk, entire and git-wt with mise
+          description: Install rg, gh, agent-browser, rtk, entire and git-wt with mise
 
         # rtk の hook と指示ファイルを、エージェントごとに rtk 自身に生成させる。
         # ~/.claude があれば Claude 用、~/.codex があれば Codex 用（どちらの sandbox にも使える）。
@@ -85,6 +86,23 @@ capabilities:
             fi
           user: agent
           description: Install the always-loaded language rule
+
+        # agent-browser の host Chrome/CDP 利用手順をエージェントに知らせる。
+        - command: |
+            set -e
+            export HOME=/home/agent
+            src=/usr/share/dev-tools/browser.md
+            if [ -d "$HOME/.claude" ]; then
+              mkdir -p "$HOME/.claude/rules"
+              cp "$src" "$HOME/.claude/rules/browser.md"
+            fi
+            if [ -d "$HOME/.codex" ]; then
+              cp "$src" "$HOME/.codex/BROWSER.md"
+              ref="@$HOME/.codex/BROWSER.md"
+              grep -qxF "$ref" "$HOME/.codex/AGENTS.md" 2>/dev/null || printf '\n%s\n' "$ref" >> "$HOME/.codex/AGENTS.md"
+            fi
+          user: agent
+          description: Install browser automation guidance
 
         # GitHub の SSH URL を HTTPS に読み替える（サンドボックス内の global git config だけ。
         # リポジトリの .git/config はホストと共有なので触らない）。

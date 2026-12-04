@@ -1,0 +1,24 @@
+#!/bin/sh
+set -eu
+
+port="${CHROME_REMOTE_PORT:-9222}"
+cdp_url="$(node --input-type=module - "$port" <<'NODE'
+const port = process.argv[2];
+const endpoint = `http://host.docker.internal:${port}/json/version`;
+try {
+  const response = await fetch(endpoint);
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const { webSocketDebuggerUrl } = await response.json();
+  if (!webSocketDebuggerUrl) throw new Error("missing webSocketDebuggerUrl");
+  const url = new URL(webSocketDebuggerUrl);
+  url.hostname = "host.docker.internal";
+  process.stdout.write(url.href);
+} catch (error) {
+  console.error(`host Chrome CDP に接続できません: ${error.message}`);
+  console.error(`host で sbx-chrome を起動し、sbx-browser-allow <sandbox-name> を実行してください。`);
+  process.exit(1);
+}
+NODE
+)"
+
+exec agent-browser --cdp "$cdp_url" --pin-tab "$@"
