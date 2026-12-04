@@ -1,0 +1,33 @@
+{
+  "cli_version": "0.13.2",
+  "checkpoint_id": "dc2190cb10bb",
+  "strategy": "manual-commit",
+  "branch": "sbx-browser",
+  "checkpoints_count": 32,
+  "files_touched": [
+    "sbx/settings.sh"
+  ],
+  "sessions": [
+    {
+      "metadata": "/dc/2190cb10bb/0/metadata.json",
+      "transcript": "/dc/2190cb10bb/0/full.jsonl",
+      "compact_transcript": "/dc/2190cb10bb/0/transcript.jsonl",
+      "content_hash": "/dc/2190cb10bb/0/content_hash.txt",
+      "prompt": "/dc/2190cb10bb/0/prompt.txt"
+    }
+  ],
+  "redaction": {
+    "replacements": 217,
+    "layers": {
+      "betterleaks": 0,
+      "connection_string": 0,
+      "credential_key": 0,
+      "credential_value": 4,
+      "credentialed_uri": 0,
+      "entropy": 222,
+      "key_context": 4,
+      "provider_token": 0,
+      "shell_stdin": 0
+    }
+  }
+}
