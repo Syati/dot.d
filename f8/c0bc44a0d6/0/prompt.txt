@@ -1,0 +1,146 @@
+copymode が不便だな
+
+---
+
+移動、選択、コピーだね emacs line にしたいんだよね
+
+---
+
+editor 開く際の間が、ちょっと嫌だよね
+
+---
+
+パッチで実現できる？
+
+---
+
+herdr って plugin あるよね？
+
+---
+
+プラグインではできないんだ？
+
+---
+
+しらべてる？
+
+---
+
+fork して実施することは可能？
+
+---
+
+てか copymode もキー割り当てできるようにすればいいよね？
+
+---
+
+fork して試してみて
+
+---
+
+fork しといたよ
+https://github.com/Syati/herdr
+
+---
+
+どうやってたしかめるの？非互換だとビルドできないってことだよね？
+
+---
+
+じゃあ main にpush しようか
+
+---
+
+ci どうなった？
+
+---
+
+https://github.com/Syati/herdr/actions/runs/46909120651/job/143559406789
+
+---
+
+あれなんで ci うごかいんだろ？
+
+---
+
+了解です
+
+---
+
+すすめてる？
+
+---
+
+はい
+
+---
+
+hai
+
+---
+
+go
+
+---
+
+<send_user_message_question_reply>
+[{"answer":"このメッセージで進める","question":"AGENTS.md のコミット前メッセージ合意が必要です。今回の workflow 修正と preview snapshot の復元を `fix: fetch upstream refs for fork contract checks` でコミット・pushしてよいですか？","questionItemId":"[\"request_user_input_async\",\"call_e962701cf7e5452d8367d977a5915ab9\",0]"}]
+</send_user_message_question_reply>
+
+---
+
+なんで fetch published documentation refs が必要だったの？
+
+---
+
+不要なブランチは削除して
+
+---
+
+ci pass したね
+
+---
+
+@Syati The model is not available for your account. This can happen if the model was disabled by your organization's policy or if your Copilot plan doesn't include access to it.
+
+これなに？
+
+---
+
+codex でreview 依頼してるんだけど　つまりどういうこと？
+
+---
+
+repository はどこにclone した？
+
+---
+
+/Users/mizuki-y/Projects/me ここにつくろうか
+
+---
+
+screenshot ってはりつけられない？
+
+---
+
+ctrl + y を押下しても スクショが貼り付けられないけど
+
+---
+
+Command＋ｖでも無理だね キーを herder にとられてる？
+
+---
+
+はりつけられないけど？
+
+---
+
+押下しました
+
+---
+
+Command V押下しても何もおこらないのよね
+
+---
+
+herder は現在の tab を別のworkspace に移動とかでできる？

@@ -1,0 +1,33 @@
+{
+  "cli_version": "0.13.2",
+  "checkpoint_id": "f8c0bc44a0d6",
+  "strategy": "manual-commit",
+  "branch": "sbx-browser",
+  "checkpoints_count": 32,
+  "files_touched": [
+    "herdr/reviewr.toml"
+  ],
+  "sessions": [
+    {
+      "metadata": "/f8/c0bc44a0d6/0/metadata.json",
+      "transcript": "/f8/c0bc44a0d6/0/full.jsonl",
+      "compact_transcript": "/f8/c0bc44a0d6/0/transcript.jsonl",
+      "content_hash": "/f8/c0bc44a0d6/0/content_hash.txt",
+      "prompt": "/f8/c0bc44a0d6/0/prompt.txt"
+    }
+  ],
+  "redaction": {
+    "replacements": 217,
+    "layers": {
+      "betterleaks": 0,
+      "connection_string": 0,
+      "credential_key": 0,
+      "credential_value": 4,
+      "credentialed_uri": 0,
+      "entropy": 222,
+      "key_context": 4,
+      "provider_token": 0,
+      "shell_stdin": 0
+    }
+  }
+}
