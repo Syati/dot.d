@@ -1,0 +1,40 @@
+{
+  "cli_version": "0.13.2",
+  "checkpoint_id": "1632bb9e347c",
+  "strategy": "manual-commit",
+  "branch": "fix-corfu-stuck-popup",
+  "checkpoints_count": 4,
+  "files_touched": [
+    "emacs.d/inits/30-corfu.el"
+  ],
+  "sessions": [
+    {
+      "metadata": "/16/32bb9e347c/0/metadata.json",
+      "transcript": "/16/32bb9e347c/0/full.jsonl",
+      "compact_transcript": "/16/32bb9e347c/0/transcript.jsonl",
+      "content_hash": "/16/32bb9e347c/0/content_hash.txt",
+      "prompt": "/16/32bb9e347c/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 36,
+    "cache_creation_tokens": 51485,
+    "cache_read_tokens": 554130,
+    "output_tokens": 6183,
+    "api_call_count": 13
+  },
+  "redaction": {
+    "replacements": 7,
+    "layers": {
+      "betterleaks": 0,
+      "connection_string": 0,
+      "credential_key": 0,
+      "credential_value": 0,
+      "credentialed_uri": 0,
+      "entropy": 0,
+      "key_context": 7,
+      "provider_token": 0,
+      "shell_stdin": 0
+    }
+  }
+}
