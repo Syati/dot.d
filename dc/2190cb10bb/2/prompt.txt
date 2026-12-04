@@ -1,0 +1,9 @@
+ショートカットで reload from buffer ってなかったけ
+
+emacs.d/inits/80-agent-shell.el:2-2
+
+;; Claude Code / Codex それぞれ用の ACP アダプタが別途必要:
+
+---
+
+自分が開いていたファイルを agent が修正した際に、りようしたいんだけど
