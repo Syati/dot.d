@@ -1,0 +1,125 @@
+transcript mode のときカーソル移動はどうすればいい？
+
+---
+
+codex です
+
+---
+
+ctrl+g を二回押下すると browsing transcript ってなるけど？
+
+---
+
+alt+up で割り当ててる transcript は？
+
+---
+
+alt+up の trascript ってのは？
+
+---
+
+open transcript だけど
+
+---
+
+scrol できないですよ
+
+---
+
+何も変わりません
+
+---
+
+ghostty + herdr でうごいてます
+
+---
+
+ここで　/keymap でてくるけど？
+
+---
+
+何もモードがかわらないけど
+
+---
+
+Commandからopen transcript できないの？ 挙動がわからないからどうなったら成功かわらない。
+
+---
+
+検索欄がでないですね
+
+---
+
+F3で検索欄はでますね
+
+---
+
+alt+ up が効かない理由をしらべて
+
+---
+
+^[[1;3A がでたへ
+
+---
+
+たたいたけど
+
+---
+
+でないね
+
+---
+
+なんか view はかわるんだけど、検索欄はでないね
+
+---
+
+変わっていたと思う
+
+---
+
+select transcript なんてないけど
+
+---
+
+select transcript で emacs keybind で移動できないの？
+
+---
+
+left 押下 de
+
+---
+
+for agents ってか session 一覧がみれるんだけど
+
+---
+
+選択モードは大丈夫です
+
+---
+
+無入力で left 押下した際 session 一覧がでるんだけど session を復元した際,sidebar がひらっきっぱになるんだけど toggle にできない？
+
+---
+
+ctrl+x ってなににわりあたってる？
+
+---
+
+composer ってなに？
+
+---
+
+Agents ってのは？
+
+---
+
+codex の tui ってめちゃめちゃ機能あるね
+
+---
+
+おすすめは機能は？
+
+---
+
+obsidian の AI にかいて

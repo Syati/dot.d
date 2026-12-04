@@ -3,7 +3,7 @@
   "checkpoint_id": "4f732d27d63f",
   "strategy": "manual-commit",
   "branch": "fix-corfu-stuck-popup",
-  "checkpoints_count": 1,
+  "checkpoints_count": 32,
   "files_touched": [
     "herdr/config.toml"
   ],
@@ -14,24 +14,31 @@
       "compact_transcript": "/4f/732d27d63f/0/transcript.jsonl",
       "content_hash": "/4f/732d27d63f/0/content_hash.txt",
       "prompt": "/4f/732d27d63f/0/prompt.txt"
+    },
+    {
+      "metadata": "/4f/732d27d63f/1/metadata.json",
+      "transcript": "/4f/732d27d63f/1/full.jsonl",
+      "compact_transcript": "/4f/732d27d63f/1/transcript.jsonl",
+      "content_hash": "/4f/732d27d63f/1/content_hash.txt",
+      "prompt": "/4f/732d27d63f/1/prompt.txt"
     }
   ],
   "token_usage": {
-    "input_tokens": 19840,
+    "input_tokens": 325475,
     "cache_creation_tokens": 0,
-    "cache_read_tokens": 7040,
-    "output_tokens": 15,
-    "api_call_count": 1
+    "cache_read_tokens": 4861824,
+    "output_tokens": 12971,
+    "api_call_count": 68
   },
   "redaction": {
-    "replacements": 1,
+    "replacements": 6,
     "layers": {
       "betterleaks": 0,
       "connection_string": 0,
       "credential_key": 0,
       "credential_value": 0,
       "credentialed_uri": 0,
-      "entropy": 0,
+      "entropy": 6,
       "key_context": 1,
       "provider_token": 0,
       "shell_stdin": 0
