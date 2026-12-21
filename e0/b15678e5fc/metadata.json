@@ -1,0 +1,40 @@
+{
+  "cli_version": "0.13.2",
+  "checkpoint_id": "e0b15678e5fc",
+  "strategy": "manual-commit",
+  "branch": "fix-corfu-stuck-popup",
+  "checkpoints_count": 6,
+  "files_touched": [
+    "ghostty/config"
+  ],
+  "sessions": [
+    {
+      "metadata": "/e0/b15678e5fc/0/metadata.json",
+      "transcript": "/e0/b15678e5fc/0/full.jsonl",
+      "compact_transcript": "/e0/b15678e5fc/0/transcript.jsonl",
+      "content_hash": "/e0/b15678e5fc/0/content_hash.txt",
+      "prompt": "/e0/b15678e5fc/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 33,
+    "cache_creation_tokens": 59503,
+    "cache_read_tokens": 555140,
+    "output_tokens": 3004,
+    "api_call_count": 12
+  },
+  "redaction": {
+    "replacements": 5,
+    "layers": {
+      "betterleaks": 0,
+      "connection_string": 0,
+      "credential_key": 0,
+      "credential_value": 0,
+      "credentialed_uri": 0,
+      "entropy": 5,
+      "key_context": 0,
+      "provider_token": 0,
+      "shell_stdin": 0
+    }
+  }
+}
