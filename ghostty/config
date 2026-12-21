@@ -27,6 +27,9 @@
 # # separated by equals signs.
 
 font-family = JetBrains Mono NL
+font-size = 13
+# RubyMine のターミナル行間 1.2 に合わせる
+adjust-cell-height = 20%
 
 # window-padding-x = 2
 #
